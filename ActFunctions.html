@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+         <script>
+            //part 1
+            // task 1
+        function startTrip() {
+        console.log("Trip Planning Started!");
+        }
+
+        // task 2
+        function calculateMiles() {
+        let day1 = 120;
+        let day2 = 180;
+        let totalMiles = day1 + day2;
+        console.log("Total Miles Traveled:", totalMiles);
+        }
+
+        // task 3
+        startTrip();        
+        calculateMiles();   
+
+
+        //part 2
+        //task 1
+        function bookFlight(destination = "Unknown Destination", days) {
+            console.log(`Booked flight to ${destination} for ${days} days`);
+        }
+        //task 2
+        bookFlight("Paris", 5);
+        bookFlight("Tokyo", 10);
+        bookFlight("New York", 3);
+        //task 3
+        bookFlight(undefined, 7); 
+
+        //part 3
+        //task 1
+        function hotelCost(nights) {
+        return nights * 100;
+        }
+        //task 2
+        
+        function getCost() {
+        return 1200; 
+
+        const cost = getCost();
+        console.log("Returned cost:", cost);
+
+        //task 3
+        function isBudgetExceeded(cost, budget) {
+        return cost > budget;
+        }
+
+        // task 4
+        console.log(isBudgetExceeded(1200, 1000)); 
+        console.log(isBudgetExceeded(800, 1500));  
+        }
+
+        //part 4
+        function multiplyExpenses(expense, days) {
+            return expense * days;
+        }
+        //task 2
+        function tripTotal(expense, days, hotelPerNight) {
+            let totalExpense = multiplyExpenses(expense, days) + hotelCost(days);
+            return totalExpense;
+        }
+        //task 3
+        tripTotal(200, 5);
+        console.log(tripTotal(200, 5));
+        //part 5
+
+        //task 1
+
+        
+        var planner = "Travel Planner";
+
+
+        function printPlanner() {
+            console.log("Global variable planner:", planner); 
+
+            var tripType = "Adventure"; 
+            console.log("Local variable tripType:", tripType); 
+
+
+        printPlanner();}
+
+
+        console.log("Accessing tripType outside function:");
+        try {
+            console.log(tripType); r
+        } catch (error) {
+            console.log("Error:", error.message);
+        }
+
+        //part 6
+        console.log("\nHoisting example:");
+
+        console.log("Value of destination before declaration:", destination); 
+        var destination = "Paris";
+        console.log("Value of destination after declaration:", destination); 
+
+
+    </script>
+
+    
+</body>
+</html>
